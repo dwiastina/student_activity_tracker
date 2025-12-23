@@ -34,4 +34,4 @@ class StudentActivityTrackerApp extends StatelessWidget {
       home: const HomePage(), 
     );
   }
-}
+} 
